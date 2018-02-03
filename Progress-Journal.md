@@ -7,3 +7,11 @@ For my Lights, Camera Project, I took inspiration from the Odessa Steps sequence
 # 29/01/18
 
 Fixed enemy spawn, working on camera.
+
+# 2/02/18
+
+Experimenting with the enemy spawn when the directional light hits a certain angle. Instead of it spawning at hardcoded angles, I instead made it spawn multiple enemies as long as its a lower angle then the threshold I supplied.
+
+# 3/02/18
+
+Working with the new camera movement/rotation scripts, I made it so once you move the camera left, the directional light will rotate towards that direction giving the player the ability to hinder the game's efforts in spawning more enemies.
