@@ -15,3 +15,7 @@ Experimenting with the enemy spawn when the directional light hits a certain ang
 # 3/02/18
 
 Working with the new camera movement/rotation scripts, I made it so once you move the camera left, the directional light will rotate towards that direction giving the player the ability to hinder the game's efforts in spawning more enemies.
+
+# 4/02/18
+
+Working on bug fixes. Trying to implement a main menu scene before starting the game.
