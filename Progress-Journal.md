@@ -22,3 +22,17 @@ Working on bug fixes. Trying to implement a main menu scene before starting the 
 
 # 5/02/18 Lights, Camera Project
 Decided not to go through with the main menu scene as it broke the shadows being casted once loading the actual game scene.
+
+# 20/02/18 Sound Project Prototype
+
+I was confused as to what to do for my project, I had two rough prototypes, one borrowed the framework of that similar to Advance Wars, the second was of made completely of my own devices, basing off of Stepmania's design. I chose the latter for my project this point forward.
+
+# 21/02/18 Sound Project Prototype
+
+Working on my Stepmania clone, I have work to do, I have completed it being a Stepmania clone, but it's devoid of the initial game Tanks was, I'm brainstorming ways to accomplish the task of incorporating Tanks into the Stepmania clone.
+
+# 22/02/18 Sound Project Prototype
+
+I've encountered bugs trying to incorporate Tanks scripts into the clone, right now I'm working on bugfixing.
+
+
