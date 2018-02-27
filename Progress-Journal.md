@@ -35,4 +35,9 @@ Working on my Stepmania clone, I have work to do, I have completed it being a St
 
 I've encountered bugs trying to incorporate Tanks scripts into the clone, right now I'm working on bugfixing.
 
+# 24/02/18 Sound Project Prototype
+I have created numerous scripts that make the game virtually completed. The game is now stable and ready for playtesting.
 
+# 26/02/18 Sound Project Prototype
+Utilizing the advice given to me by the playtesters and Prof. Barr, I have modified TankMania! to bring back elements of the game I started with, Tanks!
+![](https://i.imgur.com/SzIlxLK.png)
