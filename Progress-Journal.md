@@ -41,3 +41,14 @@ I have created numerous scripts that make the game virtually completed. The game
 # 26/02/18 Sound Project Prototype
 Utilizing the advice given to me by the playtesters and Prof. Barr, I have modified TankMania! to bring back elements of the game I started with, Tanks!
 ![](https://i.imgur.com/SzIlxLK.png)
+
+# 4/03/18 3D Objects Project 
+
+I know I want to be able to manipulate 3D objects within the game. I'm taking inspiration from Garry's Mod, but I'm not sure how I want to implement this. I am thinking of utilizing force, maybe pushing objects into a hole and something happens. It's all in the air right now.
+
+# 6/03/18 3D Objects Project
+
+I'm getting inspired by another game, "Rocket League", I was playing it recently and decided I wanted to try and merge the core concepts within that game into my own.
+
+# 11/03/18 3D Objects Project
+I successfully cloned "Rocket League" to my liking, but I need to be able to stay true to the nature of the game TANKS! which my assets derive from. That is why instead of bumping into the ball to push it forward and making it float and drop into the net, I am using the shells that the tanks fire to launch them in the air and forward. 
