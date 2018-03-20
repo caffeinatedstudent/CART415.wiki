@@ -52,3 +52,14 @@ I'm getting inspired by another game, "Rocket League", I was playing it recently
 
 # 11/03/18 3D Objects Project
 I successfully cloned "Rocket League" to my liking, but I need to be able to stay true to the nature of the game TANKS! which my assets derive from. That is why instead of bumping into the ball to push it forward and making it float and drop into the net, I am using the shells that the tanks fire to launch them in the air and forward. 
+
+# 15/03/18 3D Objects Project
+I've added a few things, namely more objects on the field to resemble the game of Tanks! more, secondly, I am currently creating more scripts for more interactions (i.e. scale manipulation) with said objects. Thinking of adding some additional text UI to explain the game more.
+
+# 18/03/18 3D Objects Project
+Working on bug fixes, successfully implemented a scale transform with the gameobjects sitting on the plane of the game, they also push the ball objects needed to score away from the player.
+
+# 19/03/18 3D Objects Project
+The Red Barrel object I have created gives minus points to the player, as do the gameobjects from before. The Blue Barrel I have created does the opposite and gives 1000 points. Added a timer which resets the level once it ends.
+
+
