@@ -46,7 +46,7 @@ I developed these games with the aid of my Professor, Prof. Pippin Bar, and the 
 
 
 
-# ## Additional Links  
+## Additional Links  
 [Development Journal](https://github.com/caffeinatedstudent/CART415/wiki/Progress-Journal)  
 [Github Dev Branch](https://github.com/caffeinatedstudent/CART415/tree/FinalProject)  
 [Tanks Tutorial Page](https://unity3d.com/learn/tutorials/s/tanks-tutorial)  
