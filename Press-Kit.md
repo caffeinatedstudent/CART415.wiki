@@ -2,19 +2,19 @@
 
 
  # Distribution
-The game is available on itch.io (Available in Mac or Windows Builds):
-[Link to Game(s)](https://caffeinatedstudent.itch.io/tanks-trio-prototypes)
+The game is available on itch.io (Available in Mac or Windows Builds):  
+[Link to Game(s)](https://caffeinatedstudent.itch.io/tanks-trio-prototypes)  
 
-# Fact Sheet
-Developer: Edwin Lucu
-Contact Email: edwin_lucu@hotmail.com
-Release Date: April 30, 2018
-Platforms: Windows, Mac
-Price: Free
-Languages: English
+# Fact Sheet  
+Developer: Edwin Lucu  
+Contact Email: edwin_lucu@hotmail.com  
+Release Date: April 30, 2018  
+Platforms: Windows, Mac  
+Price: Free  
+Languages: English  
 
 
-# Contains three polished prototypes games in one. All games are based on the unity tutorial game TANKS!
+Contains three polished prototypes games in one. All games are based on the unity tutorial game TANKS!
 
 # Description
 
@@ -32,30 +32,30 @@ Nothing like a game of b-ball, with tanks! Use your tank to propel the ball into
 
 
 # Features
-Challenging difficulting,
-Addicting gameplay,
-Fun for everyone!
+Challenging difficulting,  
+Addicting gameplay,  
+Fun for everyone!  
 
 ## Videos
-[Careful of the Shadows](https://youtu.be/9f1cBsAnRg8)
-[TankMania!](https://youtu.be/_UKcy-sBSpo)
-[Tank Hoops!](https://youtu.be/sfl2G_klAdE)
+[Careful of the Shadows](https://youtu.be/9f1cBsAnRg8)  
+[TankMania!](https://youtu.be/_UKcy-sBSpo)  
+[Tank Hoops!](https://youtu.be/sfl2G_klAdE)  
 
-History
+# History  
 I developed these games with the aid of my Professor, Prof. Pippin Bar, and the unity tutorial project, Tanks!.
 
 
 
-# ## Additional Links
-[Development Journal](https://github.com/caffeinatedstudent/CART415/wiki/Progress-Journal)
-[Github Dev Branch](https://github.com/caffeinatedstudent/CART415/tree/FinalProject)
-[Tanks Tutorial Page](https://unity3d.com/learn/tutorials/s/tanks-tutorial)
+# ## Additional Links  
+[Development Journal](https://github.com/caffeinatedstudent/CART415/wiki/Progress-Journal)  
+[Github Dev Branch](https://github.com/caffeinatedstudent/CART415/tree/FinalProject)  
+[Tanks Tutorial Page](https://unity3d.com/learn/tutorials/s/tanks-tutorial)  
 
-# About the Developer
-Edwin Lucu is a current undergrad student of Concordia University, in the field of Computation Arts. He is an artist, programmer and hobbyist game developer with goals to create games for people to enjoy.
+# About the Developer  
+Edwin Lucu is a current undergrad student of Concordia University, in the field of Computation Arts. He is an artist,  programmer and hobbyist game developer with goals to create games for people to enjoy.  
 
-# Credits
-Edwin Lucu
-The various playtesters, who gave me input to my games.
-Christoph Peters et al., Unity Technologies: the TANKS! tutorial
-Pippin Barr
+# Credits  
+Edwin Lucu  
+The various play-testers, who gave me input to my games.  
+Christoph Peters et al., Unity Technologies: the TANKS! tutorial  
+Pippin Barr  
